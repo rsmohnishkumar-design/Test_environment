@@ -7,8 +7,8 @@ test students can take on their phones or laptops.
 ## How it works
 
 1. **Login** — everyone opens the same page and types a name.
-   - Typing the code `4456` in the name box logs the teacher into the
-     **Hidden Room**.
+   - Typing the private teacher code in the name box logs the teacher into
+     the **Hidden Room**.
    - Any other name logs in as a student. Students also pick their **Grade**
      (1st–12th) and type their **Section** (e.g. "A") — this is what scopes
      which tests they can see.
@@ -55,7 +55,7 @@ test students can take on their phones or laptops.
 
 ## Security note
 
-Teacher access is gated only by the shared code `4456` checked in the
+Teacher access is gated only by the shared code checked in the
 browser — there is no real per-user authentication behind it. That's
 enough to keep casual visitors out of the Hidden Room, but anyone who knows
 to open the browser dev tools could call the same Firestore functions
